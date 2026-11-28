@@ -1,127 +1,140 @@
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 * {
-    font-style: italic;
-    cursor: default;
+  font-style: italic;
+  cursor: default;
 }
 
 .Gta {
-    color: #000000;
-    font-size: 20px;
-    animation: kf 0.5s ease forwards;
-
+  color: #000000;
+  font-size: 20px;
+  animation: kf 0.5s ease forwards;
 }
 
 header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background-color: #FD5C88;
-    padding: 10px;
-    position: fixed;
-    width: 100%;
-    top: 0;
-    left: 0;
-    border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #fd5c88;
+  padding: 10px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  border-radius: 10px;
 }
 
 a {
-    text-decoration: none;
-    color: #fff;
-    font-size: 40px;
-    margin-right: 30px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 40px;
+  margin-right: 30px;
 }
 
 .hero {
-    background-image: url(../images/hero.png);
-    background-size: cover;
-    background-position: center;
-    height: 100vh;
-    border-radius: 20px;
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  background-image: url(../images/hero.png);
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  border-radius: 20px;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
 }
 
 .hero-text {
-    position: absolute;
-    top: 300px;
-    left: 450px;
-    font-size: 50px;
-    animation: kf 0.5s ease forwards;
+  position: absolute;
+  top: 300px;
+  left: 450px;
+  font-size: 50px;
+  animation: kf 0.5s ease forwards;
 }
 
 nav {
-    animation: kf 0.5s ease forwards;
+  animation: kf 0.5s ease forwards;
 }
 
 .nav-a {
-    transition: all 0.7s ease;
+  transition: all 0.7s ease;
 }
 
-
 .nav-a:hover {
-    color: #000000;
-    transform: scale(1.1);
-    cursor: pointer;
+  color: #000000;
+  transform: scale(1.1);
+  cursor: pointer;
 }
 
 span {
-    color: #3D5FCD;
+  color: #3d5fcd;
 }
 
 .ht {
-    top: 200px;
-    left: 550px;
-    animation: kf 0.5s ease forwards;
+  top: 200px;
+  left: 550px;
+  animation: kf 0.5s ease forwards;
 }
 
 .c-sect-mtext {
-    color: #FD5C88;
-    text-align: center;
-    font-size: 30px;
-    margin-top: 200px;
-    margin-bottom: 100px;
+  color: #fd5c88;
+  text-align: center;
+  font-size: 30px;
+  margin-top: 200px;
+  margin-bottom: 100px;
 }
 
 .cards {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 100px;
-    background-color: #3D5FCD;
-    border-radius: 10px;
-    padding: 50px;
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  background-color: #3d5fcd;
+  border-radius: 10px;
+  padding: 50px;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
 }
 
 .card img {
-    width: 110%;
-    border-radius: 20px;
-    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+  width: 110%;
+  border-radius: 20px;
+  box-shadow:
+    rgba(0, 0, 0, 0.25) 0px 54px 55px,
+    rgba(0, 0, 0, 0.12) 0px -12px 30px,
+    rgba(0, 0, 0, 0.12) 0px 4px 6px,
+    rgba(0, 0, 0, 0.17) 0px 12px 13px,
+    rgba(0, 0, 0, 0.09) 0px -3px 5px;
 }
 
 .name {
-    color: yellow;
+  color: yellow;
 }
 
 .desc {
-    color: #FD5C88;
+  color: #fd5c88;
 }
 
 @keyframes kf {
-    0% {
-        transform: scale(0.1);
-    }
+  0% {
+    transform: scale(0.1);
+  }
 
-    40% {
-        transform: scale(0.3);
-    }
+  40% {
+    transform: scale(0.3);
+  }
 
-    70% {
-        transform: scale(0.5);
-    }
+  70% {
+    transform: scale(0.5);
+  }
 
-    100% {
-        transform: scale(1);
-    }
+  100% {
+    transform: scale(1);
+  }
 }
