@@ -121,6 +121,48 @@ span {
   color: #fd5c88;
 }
 
+.hb {
+  position: absolute;
+  top: 500px;
+  left: 540px;
+  background: none;
+  border-radius: 5px;
+  border-color: #3d5fcd;
+  cursor: pointer;
+  transition: all 0.5s ease;
+  padding: 10px;
+}
+
+.hbt {
+  color: #d0ff00;
+  cursor: pointer;
+}
+
+.hb:hover {
+  transform: scale(1.2);
+}
+
+.ch-btns {
+  border-radius: 10px;
+  padding: 10px;
+  background: none;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.btn-t {
+  color: gold;
+  cursor: pointer;
+}
+
+.ch-btns:hover {
+  transform: scale(1.1);
+}
+
+.characters-section {
+  margin-bottom: 300px;
+}
+
 @keyframes kf {
   0% {
     transform: scale(0.1);
